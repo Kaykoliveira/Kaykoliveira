@@ -1,10 +1,10 @@
 # Kayk de Oliveira Fonseca
 
-**Análise de Dados · Engenharia de Dados · SQL, Python & Power BI**
+**Análise de Dados · Engenharia de Dados · SQL, Python & Desenvolvimento**
 
 Vitória, ES — Brasil
 
-Construo minha base em dados com foco em modelagem relacional, consultas SQL, análise exploratória e automação de processos. Transito entre bancos de dados, visualização em BI e desenvolvimento de aplicações práticas para resolver problemas reais de negócio.
+Atuo na construção de soluções orientadas a dados, unindo análise exploratória, visualização em BI e fundamentos de desenvolvimento de software. Meu foco atual está em **Análise de Dados** com transição estruturada para **Engenharia de Dados** — dominando modelagem relacional e dimensional, SQL avançado, Python e automação de fluxos.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
@@ -13,10 +13,10 @@ Construo minha base em dados com foco em modelagem relacional, consultas SQL, an
 
 ## Destaques
 
-* **Análise e modelagem em múltiplos SGBDs.** Prática contínua em SQL Server, PostgreSQL, MySQL e Oracle Database, integrando consultas estruturadas com Excel, Power BI e Python.
-* **Sistemas de gestão orientados a dados.** Estruturação de um sistema estilo ERP para compras, estoque e fornecedores, incluindo ranking de fornecedores, controle de cotações e dashboards de apoio à decisão.
-* **Automação de fluxos e CRM.** Configuração de CRM (DataCrazy) e construção de fluxos automatizados de atendimento e mensagens com n8n e WhatsApp Business API.
-* **Produto digital em equipe.** Desenvolvimento do **Vivotour**, aplicativo de turismo e experiências locais focado no Espírito Santo.
+* **SQL e Modelagem em Múltiplos Bancos.** Prática em SQL Server, PostgreSQL, MySQL e Oracle Database, cobrindo consultas analíticas, agregações, modelagem relacional e estruturação de bases para BI.
+* **Análise de Dados e BI.** Construção de indicadores, tratamento de dados e dashboards integrando bancos SQL com Power BI, Excel e scripts em Python.
+* **Desenvolvimento e Estruturação de Sistemas.** Experiência na concepção de sistemas de gestão (compras, estoque e fornecedores) e aplicativos em equipe, conectando regras de negócio à camada de dados.
+* **Automação e Integração via API.** Criação de fluxos automatizados de dados, atendimento e CRM utilizando n8n e WhatsApp Business API.
 
 ---
 
@@ -24,16 +24,16 @@ Construo minha base em dados com foco em modelagem relacional, consultas SQL, an
 
 | Projeto | O que faz | Stack / Foco |
 | :--- | :--- | :--- |
-| **[Análises SQL — ContosoRetailDW](#)** | Consultas analíticas, KPIs de vendas, agregações e modelagem sobre base de varejo. | SQL Server, SSMS, Power BI |
-| **[Sistema de Compras e Estoque](#)** | Sistema web/mobile de gestão de pedidos, cotações, inventário e avaliação de fornecedores. | Modelagem Relacional, Dashboards, BI |
-| **[Vivotour](#)** | App de roteiros, turismo e experiências locais no Espírito Santo desenvolvido em equipe. | Produto, UX, Banco de Dados |
-| **[Automações de Atendimento](#)** | Fluxos automatizados de leads, atendimento e pagamentos para operação comercial. | n8n, WhatsApp Business API, CRM |
+| **[Análises SQL — ContosoRetailDW](#)** | Consultas analíticas, KPIs de varejo, agregações complexas e modelagem para tomada de decisão. | SQL Server, SSMS, Power BI |
+| **[Sistema de Compras e Estoque](#)** | Sistema de gestão de pedidos, cotações, inventário e ranking de fornecedores com foco em dados. | Modelagem Relacional, BI, Desenvolvimento |
+| **[Automações e Integração de Fluxos](#)** | Pipelines de automação para leads, atendimento e sincronização de dados comerciais. | n8n, APIs, CRM |
+| **[Vivotour](#)** | Aplicativo de turismo e experiências locais no Espírito Santo desenvolvido em equipe. | Produto, Banco de Dados, Desenvolvimento |
 
 ---
 
 ## Tech stack
 
-**Dados & BI**
+**Dados & Analytics**
 
 ![SQL](https://img.shields.io/badge/SQL-24292E?style=flat-square&logo=databricks&logoColor=FF3621)
 ![Python](https://img.shields.io/badge/Python-24292E?style=flat-square&logo=python&logoColor=3776AB)
@@ -47,7 +47,17 @@ Construo minha base em dados com foco em modelagem relacional, consultas SQL, an
 ![MySQL](https://img.shields.io/badge/MySQL-24292E?style=flat-square&logo=mysql&logoColor=4479A1)
 ![Oracle](https://img.shields.io/badge/Oracle-24292E?style=flat-square&logo=oracle&logoColor=F80000)
 
-**Ferramentas & Automação**
+**Desenvolvimento & Ferramentas**
 
 ![Git](https://img.shields.io/badge/Git-24292E?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](
+![GitHub](https://img.shields.io/badge/GitHub-24292E?style=flat-square&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-24292E?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![n8n](https://img.shields.io/badge/n8n-24292E?style=flat-square&logo=n8n&logoColor=EA4B71)
+
+---
+
+## Atualmente
+
+* Aprofundando **SQL avançado**, **Python para dados** e **modelagem dimensional** visando atuação em Análise e Engenharia de Dados.
+* Consolidando boas práticas de desenvolvimento e versionamento com **Git e GitHub** em projetos práticos de portfólio.
+* Colaborando no desenvolvimento do aplicativo **Vivotour**.
